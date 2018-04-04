@@ -10,4 +10,4 @@ The library provides two ways of dealing with color extraction. Independent on w
     
     The primary color target sets a strong focus on color population, while the accent color target also weighs color saturation. The primary color usually tends to be darker and less vibrant in comparison to the accent color.
     
-    In a normal use case, the primary color can be used to tint bigger areas and surfaces of your user interface, while the accent color should only be used to be, well, an accent color, applied only on small portions of the interface.
+    In a normal use case, the primary color can be used to tint bigger areas and surfaces of your user interface, while the accent color should only be used to pose an accent, applied only on small portions of the interface.
