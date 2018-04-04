@@ -1,5 +1,5 @@
-* [Overview](./Home)
-* [Usecases](./Usecases)
-* [Implementation](./Implementation-(Core-Library)) 
+* [**Overview**](./Home)
+* [**Usecases**](./Usecases)
+* [**Implementation**](./Implementation-(Core-Library)) 
   * [Core Library](./Implementation-(Core-Library))
   * [Glide Extensions](./Implementation-(Glide-Extensions))
