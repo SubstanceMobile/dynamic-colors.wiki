@@ -55,7 +55,7 @@ val colorPackage: DominantColorPackage = dynamicColors.extractDominantColors()
 val dominant: Int = colorPackage.dominantColor
 
 /* 20% darker variant of the dominant color */
-val dominantDark: int = colorPackage.dominantDarkColor
+val dominantDark: Int = colorPackage.dominantDarkColor
 
 /* Primary text color for text displayed on top of the dominant color */
 val primaryText: Int = colorPackage.dominantTextColor
