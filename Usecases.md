@@ -6,7 +6,7 @@ The library provides two ways of dealing with color extraction. Independent on w
 
 2. #### UI color extraction
 
-    When choosing UI color extraction, the library will extract two colors from within the passed image. They follow targets specified to result in near perfect matches for their respective field of use. Both colors aim for a lightness of ```0.675F```, biasing the results to be slightly lighter than originally - as images tend to be rather dark, while usually lighter colors are better suited for accompanying user interfaces.
+    When choosing UI color extraction, the library will extract two colors from within the passed image. They follow targets specified to result in near perfect matches for their respective field of use. Both colors aim for a lightness of ```0.675F```, biasing the results to be slightly lighter than original - as images tend to be rather dark, while usually lighter colors are better suited for accompanying user interfaces.
     
     The primary color target sets a strong focus on color population, while the accent color target also weighs color saturation. The primary color usually tends to be darker and less vibrant in comparison to the accent color.
     
