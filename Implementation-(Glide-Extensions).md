@@ -56,7 +56,7 @@ requestBuilder.accentMode(DynamicColors.MODE_RANGE_ACCENT_NEUTRAL)
 requestBuilder.transition(DrawableTransitionOptions()
         .crossFade())
 
-/* To wrap it up, your 'into' statement looks like this */
+/* To wrap things up, your 'into' statement looks like this */
 requestBuilder.into(imageView) { bitmap, colorPackage ->
              /* Take it away! */
          }
