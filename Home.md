@@ -1,6 +1,6 @@
 ### Overview
 
-```dynamic-colors``` is a small and lightweight wrapper around Google's Palette API from the Android Support Library. The library simplifies and abstracts dealing with image color extraction on Android.
+dynamic-colors is a small and lightweight wrapper around Google's Palette API from the Android Support Library. The library simplifies and abstracts dealing with image color extraction on Android.
 
 ### Installation (Gradle)
 
@@ -19,3 +19,4 @@ implementation 'com.github.SubstanceMobile:dynamic-colors:<release>'
 
 /* Include only the core library (excluding the glide extension) */
 implementation 'com.github.SubstanceMobile.dynamic-colors:dynamic-colors-core:<release>'
+```
