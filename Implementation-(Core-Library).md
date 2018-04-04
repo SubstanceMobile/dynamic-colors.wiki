@@ -3,16 +3,16 @@ An instance of the main class, ```DynamicColors```, can be obtained by calling s
 
 ```kotlin
 /* A plain Bitmap - yes, it may even be null! */
-DynamicColors#from(Bitmap?)
+DynamicColors.from(Bitmap?)
 
 /* A File */
-DynamicColors#from(File)
+DynamicColors.from(File)
 
 /* A file path */
-DynamicColors#from(String)
+DynamicColors.from(String)
 
 /* A Uri - file, content and http/https schemes are accepted */
-DynamicColors#from(Context, Uri)
+DynamicColors.from(Context, Uri)
 
 /* A Drawable resource */
 DynamicColors#from(Resources, Int)
