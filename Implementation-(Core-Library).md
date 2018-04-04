@@ -15,7 +15,7 @@ DynamicColors.from(String)
 DynamicColors.from(Context, Uri)
 
 /* A Drawable resource */
-DynamicColors#from(Resources, Int)
+DynamicColors.from(Resources, Int)
 ```
 ### Extraction
 
