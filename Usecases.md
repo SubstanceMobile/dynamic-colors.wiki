@@ -2,11 +2,11 @@ The library provides two ways of dealing with color extraction. Independent on w
 
 1. #### Dominant color extraction
 
-    When choosing dominant color extraction, the library will extract the color with the highest population from within the passed image, regardless of its lightness or other factors. The resulting colors may range from ```#FF000000``` (pure black) to ```#FFFFFFFF``` (pure white).
+    When choosing dominant color extraction, the library will extract the color with the highest population from within the passed image, regardless of its lightness or other factors. The resulting colors may range from `#FF000000` (pure black) to `#FFFFFFFF` (pure white).
 
 2. #### UI color extraction
 
-    When choosing UI color extraction, the library will extract two colors from within the passed image. They follow targets specified to result in near perfect matches for their respective field of use. Both colors aim for a lightness of ```0.675F```, biasing the results to be slightly lighter than original - as images tend to be rather dark, while usually lighter colors are better suited for accompanying user interfaces.
+    When choosing UI color extraction, the library will extract two colors from within the passed image. They follow targets specified to result in near perfect matches for their respective field of use. Both colors aim for a lightness of `0.675F`, biasing the results to be slightly lighter than original - as images tend to be rather dark, while usually lighter colors are better suited for accompanying user interfaces.
     
     The primary color target sets a strong focus on color population, while the accent color target also weighs color saturation. The primary color usually tends to be darker and less vibrant in comparison to the accent color.
     
