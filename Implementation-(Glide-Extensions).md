@@ -24,7 +24,7 @@ class SampleGlideModule : AppGlideModule()
 
 ### Usage
 
-As mentioned above, these extensions provide a seamless integration of this library into your usual Glide load flow. The following snippet demonstrates how things work:
+As mentioned above, these extensions provide a seamless integration of dynamic-colors into your usual Glide load flow. The following snippet demonstrates how things work:
 ```kotlin
 import mobile.substance.colors.extensions.glide.loadWithColors
 import mobile.substance.colors.extensions.glide.mode
