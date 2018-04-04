@@ -15,4 +15,7 @@ allprojects {
 Next, add the following line(s) to your module-level build.gradle file's dependencies section:
 ```groovy
 /* Include the whole library */
-implementation 'com.github.SubstanceMobile:dynamic-colors:<version>'
+implementation 'com.github.SubstanceMobile:dynamic-colors:<release>'
+
+/* Include only the core library (excluding the glide extension) */
+implementation 'com.github.SubstanceMobile.dynamic-colors:dynamic-colors-core:<release>'
